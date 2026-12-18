@@ -1,0 +1,577 @@
+{
+ "pack": "buildright-osha",
+ "packVersion": "2.0",
+ "packDate": "2026-12-18",
+ "standard": "29 CFR 1926 (construction)",
+ "officialIndex": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926",
+ "ecfr": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926",
+ "update": {
+  "hostedPackUrl": null,
+  "flow": "Publish newer osha-pack.json at hosted URL; app downloads when online, verifies packVersion/packDate, swaps content without app rebuild. Offline pack in this build until hosting is set."
+ },
+ "topics": [
+  {
+   "id": "falls",
+   "title": "Fall Protection",
+   "citation": "29 CFR 1926.501"
+  },
+  {
+   "id": "ladders",
+   "title": "Ladders",
+   "citation": "29 CFR 1926.1053"
+  },
+  {
+   "id": "scaffolds",
+   "title": "Scaffolds",
+   "citation": "29 CFR 1926.451"
+  },
+  {
+   "id": "excavation",
+   "title": "Excavation & Trenching",
+   "citation": "29 CFR 1926.652"
+  },
+  {
+   "id": "electrical",
+   "title": "Electrical Safety & GFCI",
+   "citation": "29 CFR 1926.404"
+  },
+  {
+   "id": "ppe",
+   "title": "PPE \u2014 Head, Eye, Hand, Foot",
+   "citation": "29 CFR 1926.95"
+  },
+  {
+   "id": "silica",
+   "title": "Respirable Crystalline Silica",
+   "citation": "29 CFR 1926.1153"
+  },
+  {
+   "id": "hazcom",
+   "title": "Hazard Communication (HazCom / SDS)",
+   "citation": "29 CFR 1926.59"
+  },
+  {
+   "id": "heat",
+   "title": "Heat Illness \u2014 Status & Duties",
+   "citation": "OSH Act \u00a75(a)(1) + state rules"
+  },
+  {
+   "id": "cranes",
+   "title": "Cranes & Rigging",
+   "citation": "29 CFR 1926.1400"
+  },
+  {
+   "id": "tools",
+   "title": "Hand & Power Tools",
+   "citation": "29 CFR 1926.300"
+  },
+  {
+   "id": "housekeeping",
+   "title": "Housekeeping & Sanitation",
+   "citation": "29 CFR 1926.25"
+  },
+  {
+   "id": "fire",
+   "title": "Fire Prevention & Extinguishers",
+   "citation": "29 CFR 1926.150"
+  },
+  {
+   "id": "confined",
+   "title": "Confined Spaces in Construction",
+   "citation": "29 CFR 1926.1203"
+  },
+  {
+   "id": "lead",
+   "title": "Lead in Construction",
+   "citation": "29 CFR 1926.62"
+  },
+  {
+   "id": "asbestos",
+   "title": "Asbestos in Construction",
+   "citation": "29 CFR 1926.1101"
+  }
+ ],
+ "note": "v2.0: actual 29 CFR 1926 code text per section (Code Text / What It Means / Residential Jobsite / Checklist), subparts C-X. Federal OSHA; state plans can be stricter. Not legal advice.",
+ "codeSections": [
+  {
+   "citation": "1926.20",
+   "title": "General safety and health provisions",
+   "subpart": "C"
+  },
+  {
+   "citation": "1926.21",
+   "title": "Safety training and education",
+   "subpart": "C"
+  },
+  {
+   "citation": "1926.28",
+   "title": "Personal protective equipment \u2014 general requirements",
+   "subpart": "C"
+  },
+  {
+   "citation": "1926.32",
+   "title": "Definitions \u2014 competent person and qualified person",
+   "subpart": "C"
+  },
+  {
+   "citation": "1926.50",
+   "title": "Medical services and first aid",
+   "subpart": "D"
+  },
+  {
+   "citation": "1926.51",
+   "title": "Sanitation",
+   "subpart": "D"
+  },
+  {
+   "citation": "1926.52",
+   "title": "Occupational noise exposure",
+   "subpart": "D"
+  },
+  {
+   "citation": "1926.55",
+   "title": "Gases, vapors, fumes, dusts, and mists",
+   "subpart": "D"
+  },
+  {
+   "citation": "1926.59",
+   "title": "Hazard communication",
+   "subpart": "D"
+  },
+  {
+   "citation": "1926.62",
+   "title": "Lead",
+   "subpart": "D"
+  },
+  {
+   "citation": "1926.65",
+   "title": "Hazardous waste operations and emergency response \u2014 awareness",
+   "subpart": "D"
+  },
+  {
+   "citation": "1926.95",
+   "title": "Criteria for personal protective equipment",
+   "subpart": "E"
+  },
+  {
+   "citation": "1926.100",
+   "title": "Head protection",
+   "subpart": "E"
+  },
+  {
+   "citation": "1926.102",
+   "title": "Eye and face protection",
+   "subpart": "E"
+  },
+  {
+   "citation": "1926.103",
+   "title": "Respiratory protection",
+   "subpart": "E"
+  },
+  {
+   "citation": "1926.104",
+   "title": "Safety belts, lifelines, and lanyards \u2014 awareness",
+   "subpart": "E"
+  },
+  {
+   "citation": "1926.105",
+   "title": "Safety nets",
+   "subpart": "E"
+  },
+  {
+   "citation": "1926.106",
+   "title": "Working over or near water",
+   "subpart": "E"
+  },
+  {
+   "citation": "1926.150",
+   "title": "Fire protection",
+   "subpart": "F"
+  },
+  {
+   "citation": "1926.151",
+   "title": "Fire prevention",
+   "subpart": "F"
+  },
+  {
+   "citation": "1926.152",
+   "title": "Flammable and combustible liquids",
+   "subpart": "F"
+  },
+  {
+   "citation": "1926.153",
+   "title": "Liquefied petroleum gas (LPG)",
+   "subpart": "F"
+  },
+  {
+   "citation": "1926.154",
+   "title": "Temporary heating devices",
+   "subpart": "F"
+  },
+  {
+   "citation": "1926.200",
+   "title": "Accident prevention signs and tags",
+   "subpart": "G"
+  },
+  {
+   "citation": "1926.201",
+   "title": "Signaling",
+   "subpart": "G"
+  },
+  {
+   "citation": "1926.202",
+   "title": "Barricades",
+   "subpart": "G"
+  },
+  {
+   "citation": "1926.203",
+   "title": "Definitions \u2014 signs, signals, and barricades",
+   "subpart": "G"
+  },
+  {
+   "citation": "1926.250",
+   "title": "General requirements for storage and materials handling",
+   "subpart": "H"
+  },
+  {
+   "citation": "1926.251",
+   "title": "Rigging equipment for material handling",
+   "subpart": "H"
+  },
+  {
+   "citation": "1926.252",
+   "title": "Disposal of waste materials",
+   "subpart": "H"
+  },
+  {
+   "citation": "1926.300",
+   "title": "General requirements for tools \u2014 hand and power",
+   "subpart": "I"
+  },
+  {
+   "citation": "1926.301",
+   "title": "Hand tools",
+   "subpart": "I"
+  },
+  {
+   "citation": "1926.302",
+   "title": "Power-operated hand tools",
+   "subpart": "I"
+  },
+  {
+   "citation": "1926.303",
+   "title": "Abrasive wheels and tools",
+   "subpart": "I"
+  },
+  {
+   "citation": "1926.304",
+   "title": "Woodworking tools",
+   "subpart": "I"
+  },
+  {
+   "citation": "1926.305",
+   "title": "Jacks \u2014 lever and ratchet, screw, and hydraulic",
+   "subpart": "I"
+  },
+  {
+   "citation": "1926.306",
+   "title": "Air receivers",
+   "subpart": "I"
+  },
+  {
+   "citation": "1926.350",
+   "title": "Gas welding and cutting",
+   "subpart": "J"
+  },
+  {
+   "citation": "1926.351",
+   "title": "Arc welding and cutting",
+   "subpart": "J"
+  },
+  {
+   "citation": "1926.352",
+   "title": "Fire prevention in welding, cutting, and heating",
+   "subpart": "J"
+  },
+  {
+   "citation": "1926.353",
+   "title": "Ventilation and protection in welding, cutting, and heating",
+   "subpart": "J"
+  },
+  {
+   "citation": "1926.354",
+   "title": "Welding, cutting, and heating in confined spaces",
+   "subpart": "J"
+  },
+  {
+   "citation": "1926.403",
+   "title": "General requirements - electrical",
+   "subpart": "K"
+  },
+  {
+   "citation": "1926.404",
+   "title": "Wiring design and protection - GFCI and grounding",
+   "subpart": "K"
+  },
+  {
+   "citation": "1926.405",
+   "title": "Wiring methods, components, and equipment for general use",
+   "subpart": "K"
+  },
+  {
+   "citation": "1926.406",
+   "title": "Specific purpose equipment and installations",
+   "subpart": "K"
+  },
+  {
+   "citation": "1926.407",
+   "title": "Hazardous (classified) locations",
+   "subpart": "K"
+  },
+  {
+   "citation": "1926.408",
+   "title": "Special systems",
+   "subpart": "K"
+  },
+  {
+   "citation": "1926.416",
+   "title": "General requirements - qualified persons and power-line clearances",
+   "subpart": "K"
+  },
+  {
+   "citation": "1926.417",
+   "title": "Lockout and tagging of circuits",
+   "subpart": "K"
+  },
+  {
+   "citation": "1926.450",
+   "title": "Scope, application, and definitions - scaffolds",
+   "subpart": "L"
+  },
+  {
+   "citation": "1926.451",
+   "title": "General requirements - scaffolds",
+   "subpart": "L"
+  },
+  {
+   "citation": "1926.452",
+   "title": "Additional requirements for specific scaffold types",
+   "subpart": "L"
+  },
+  {
+   "citation": "1926.453",
+   "title": "Aerial lifts",
+   "subpart": "L"
+  },
+  {
+   "citation": "1926.454",
+   "title": "Training requirements - scaffolds and aerial lifts",
+   "subpart": "L"
+  },
+  {
+   "citation": "1926.500",
+   "title": "Scope, application, and definitions - fall protection",
+   "subpart": "M"
+  },
+  {
+   "citation": "1926.501",
+   "title": "Duty to have fall protection",
+   "subpart": "M"
+  },
+  {
+   "citation": "1926.502",
+   "title": "Fall protection systems criteria and practices",
+   "subpart": "M"
+  },
+  {
+   "citation": "1926.503",
+   "title": "Training requirements - fall protection",
+   "subpart": "M"
+  },
+  {
+   "citation": "1926.600",
+   "title": "Equipment - general requirements",
+   "subpart": "O"
+  },
+  {
+   "citation": "1926.601",
+   "title": "Motor vehicles",
+   "subpart": "O"
+  },
+  {
+   "citation": "1926.602",
+   "title": "Material handling equipment",
+   "subpart": "O"
+  },
+  {
+   "citation": "1926.604",
+   "title": "Site clearing",
+   "subpart": "O"
+  },
+  {
+   "citation": "1926.605",
+   "title": "Marine operations and equipment - awareness",
+   "subpart": "O"
+  },
+  {
+   "citation": "1926.650",
+   "title": "Scope, application, and definitions - excavations",
+   "subpart": "P"
+  },
+  {
+   "citation": "1926.651",
+   "title": "Specific excavation requirements",
+   "subpart": "P"
+  },
+  {
+   "citation": "1926.652",
+   "title": "Requirements for protective systems - excavations",
+   "subpart": "P"
+  },
+  {
+   "citation": "1926.700",
+   "title": "General requirements - concrete and masonry construction",
+   "subpart": "Q"
+  },
+  {
+   "citation": "1926.701",
+   "title": "Formwork",
+   "subpart": "Q"
+  },
+  {
+   "citation": "1926.702",
+   "title": "Equipment and tools - concrete and masonry",
+   "subpart": "Q"
+  },
+  {
+   "citation": "1926.703",
+   "title": "Cast-in-place concrete",
+   "subpart": "Q"
+  },
+  {
+   "citation": "1926.704",
+   "title": "Precast concrete",
+   "subpart": "Q"
+  },
+  {
+   "citation": "1926.705",
+   "title": "Lift-slab construction",
+   "subpart": "Q"
+  },
+  {
+   "citation": "1926.706",
+   "title": "Masonry construction",
+   "subpart": "Q"
+  },
+  {
+   "citation": "1926.750",
+   "title": "Scope and definitions - steel erection",
+   "subpart": "R"
+  },
+  {
+   "citation": "1926.752",
+   "title": "Site layout, site-specific erection plan, and construction sequence",
+   "subpart": "R"
+  },
+  {
+   "citation": "1926.754",
+   "title": "Structural steel assembly",
+   "subpart": "R"
+  },
+  {
+   "citation": "1926.757",
+   "title": "Open web steel joists",
+   "subpart": "R"
+  },
+  {
+   "citation": "1926.760",
+   "title": "Fall protection - steel erection",
+   "subpart": "R"
+  },
+  {
+   "citation": "1926.800",
+   "title": "Underground construction",
+   "subpart": "S"
+  },
+  {
+   "citation": "1926.850",
+   "title": "Preparatory operations - demolition",
+   "subpart": "T"
+  },
+  {
+   "citation": "1926.851",
+   "title": "Stairways, passageways, and ladders - demolition",
+   "subpart": "T"
+  },
+  {
+   "citation": "1926.852",
+   "title": "Chutes - demolition",
+   "subpart": "T"
+  },
+  {
+   "citation": "1926.854",
+   "title": "Removal of walls, floors, and materials - demolition",
+   "subpart": "T"
+  },
+  {
+   "citation": "1926.856",
+   "title": "Removal of materials - demolition",
+   "subpart": "T"
+  },
+  {
+   "citation": "1926.859",
+   "title": "Mechanical demolition",
+   "subpart": "T"
+  },
+  {
+   "citation": "1926.1050",
+   "title": "Scope, application, and definitions - stairways and ladders",
+   "subpart": "X"
+  },
+  {
+   "citation": "1926.1051",
+   "title": "General requirements - stairways and ladders",
+   "subpart": "X"
+  },
+  {
+   "citation": "1926.1052",
+   "title": "Stairways",
+   "subpart": "X"
+  },
+  {
+   "citation": "1926.1053",
+   "title": "Ladders",
+   "subpart": "X"
+  },
+  {
+   "citation": "1926.1060",
+   "title": "Training requirements - stairways and ladders",
+   "subpart": "X"
+  },
+  {
+   "citation": "1926.1203",
+   "title": "General requirements - confined spaces in construction",
+   "subpart": "AA"
+  },
+  {
+   "citation": "1926.1204",
+   "title": "Permit-required confined space program",
+   "subpart": "AA"
+  },
+  {
+   "citation": "1926.1211",
+   "title": "Rescue and emergency services - confined spaces",
+   "subpart": "AA"
+  },
+  {
+   "citation": "1926.1153",
+   "title": "Respirable crystalline silica",
+   "subpart": "CC"
+  },
+  {
+   "citation": "1926.1101",
+   "title": "Asbestos",
+   "subpart": "CC"
+  }
+ ]
+}

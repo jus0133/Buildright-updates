@@ -1,0 +1,10 @@
+{
+  "manifestVersion": 1,
+  "generated": "2026-12-18",
+  "packs": [
+    {"id": "osha", "version": "2.1", "date": "2026-12-18",
+     "url": "https://jus0133.github.io/Buildright-updates/packs/osha-2.1.json",
+     "sha256": "1c8946de4aaf80c16314d5402b75a6bdbea6329c5316e7227d7509574ebb3ce3",
+     "changelog": "Actual 29 CFR 1926 code text, handbook search, toolbox talks."}
+  ]
+}
